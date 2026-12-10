@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice Project – Catering Inquiry Web Form</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0F4C5C}a:hover{color:#C2540E}
+</style>
+<style>body{background:#E9E9E2}.page{margin:24px auto;width:max-content;max-width:100%;overflow-x:auto;box-shadow:0 4px 24px rgba(0,0,0,.08)}</style>
+</head>
+<body>
+<div class="page"><div style="width: 1200px; height: 1400px; box-sizing: border-box; padding: 48px; background: #F7F7F2; font-family: Inter, sans-serif; color: #1F2A30; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B04A0A">Practice Project 05 · Fictional client: Bloom &amp; Brew Café</div>
+<h1 style="margin: 0; font-family: Poppins, sans-serif; font-size: 34px; color: #0F4C5C">Catering Inquiry Web Form</h1>
+<p style="margin: 0; font-size: 16px; color: #44525A">Brief: replace catering emails with a form that saves each inquiry to a database. Built with HTML, CSS, JavaScript, PHP and MySQL.</p>
+</div>
+<a href="index.html" style="background: #0F4C5C; color: #FFFFFF; padding: 12px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap">← Back to portfolio</a>
+</div>
+<div style="display: flex; gap: 24px">
+<form style="flex: 1; background: #FFFFFF; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.06)">
+<h2 style="margin: 0; font-family: Poppins, sans-serif; font-size: 22px; color: #3B2A20">Book Catering with Bloom &amp; Brew</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Full name<input type="text" placeholder="Juan Dela Cruz" style="padding: 11px 12px; border: 1px solid #C9CFC9; border-radius: 6px; font-size: 15px; font-family: Inter, sans-serif"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Email<input type="email" placeholder="you@company.com" style="padding: 11px 12px; border: 1px solid #C9CFC9; border-radius: 6px; font-size: 15px; font-family: Inter, sans-serif"></label>
+<div style="display: flex; gap: 12px">
+<label style="flex: 1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Event date<input type="date" style="padding: 10px 12px; border: 1px solid #C9CFC9; border-radius: 6px; font-size: 15px; font-family: Inter, sans-serif"></label>
+<label style="flex: 1; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Guests<input type="number" placeholder="40" style="padding: 11px 12px; border: 1px solid #C9CFC9; border-radius: 6px; font-size: 15px; font-family: Inter, sans-serif"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Package<select style="padding: 11px 12px; border: 1px solid #C9CFC9; border-radius: 6px; font-size: 15px; font-family: Inter, sans-serif; background: #FFFFFF"><option>Coffee Bar</option><option>Coffee &amp; Pastries</option><option>Full Breakfast</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Notes<textarea rows="3" placeholder="Dietary needs, venue, timing…" style="padding: 11px 12px; border: 1px solid #C9CFC9; border-radius: 6px; font-size: 15px; font-family: Inter, sans-serif; resize: none"></textarea></label>
+<button type="button" style="background: #3B2A20; color: #FFFFFF; border: none; padding: 13px; border-radius: 8px; font-size: 15px; font-weight: 600; font-family: Inter, sans-serif; cursor: pointer">Send inquiry</button>
+</form>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #1F2A30; color: #D5E3E1; border-radius: 12px; padding: 22px; font-family: monospace; font-size: 13px; line-height: 1.6; white-space: pre">CREATE TABLE catering_inquiries (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  full_name VARCHAR(100) NOT NULL,
+  email VARCHAR(120) NOT NULL,
+  event_date DATE NOT NULL,
+  guests INT,
+  package VARCHAR(40),
+  notes TEXT,
+  status VARCHAR(20) DEFAULT 'New',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: Poppins, sans-serif; font-size: 18px">What it does</h2>
+<div style="font-size: 15px; line-height: 1.6; color: #44525A">Checks required fields with JavaScript · saves each inquiry with PHP and MySQL · sends the owner an email alert · shows a thank-you message to the customer.</div>
+</div>
+<div style="background: #0F4C5C; color: #FFFFFF; border-radius: 12px; padding: 18px 22px; font-size: 15px; line-height: 1.55">Skills shown: HTML · CSS · JavaScript · PHP · MySQL · basic IT support</div>
+</div>
+</div>
+<div style="display: flex; gap: 24px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px"><div style="font-family: Poppins, sans-serif; font-weight: 600; font-size: 16px">JavaScript (validation)</div><div style="background: #1F2A30; color: #D5E3E1; border-radius: 12px; padding: 18px; font-family: monospace; font-size: 12px; line-height: 1.6; white-space: pre-wrap">document.getElementById('cateringForm').addEventListener('submit', function (e) {
+  const date = new Date(this.event_date.value);
+  if (date &lt; new Date()) {
+    e.preventDefault();
+    alert('Please choose a future event date.');
+  }
+});</div></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px"><div style="font-family: Poppins, sans-serif; font-weight: 600; font-size: 16px">PHP (submit.php)</div><div style="background: #1F2A30; color: #D5E3E1; border-radius: 12px; padding: 18px; font-family: monospace; font-size: 12px; line-height: 1.6; white-space: pre-wrap">&lt;?php
+$conn = new mysqli("localhost", "db_user", "db_password", "bloom_brew");
+$stmt = $conn-&gt;prepare("INSERT INTO catering_inquiries
+  (full_name, email, event_date, guests, package, notes) VALUES (?, ?, ?, ?, ?, ?)");
+$stmt-&gt;bind_param("sssiss", $_POST['full_name'], $_POST['email'],
+  $_POST['event_date'], $_POST['guests'], $_POST['package'], $_POST['notes']);
+$stmt-&gt;execute();
+mail("owner@bloombrew.example.com", "New catering inquiry", "From: " . $_POST['full_name']);
+echo "Thank you! We'll get back to you within 24 hours.";
+?&gt;</div></div>
+</div>
+</div></div>
+</body>
+</html>
